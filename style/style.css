@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  color: rgb(0, 255, 0);
+  background-color: #000000;
+  text-align: center;
+}
+h1 {
+  font-size: 50px;
+}
+.first-p {
+  color: #FFFF00;
+  position: absolute;
+  top: 21%;
+  left: 4%;
+  transform: scaleY(1.8);
+  transform-origin: center;
+}
+.second-p {
+  color: #FF0000;
+  position: absolute;
+  top: 37%;
+  left: 62%;
+  transform: scaleY(1.9);
+  transform-origin: center;
+  font-size: 28px;
+}
+.third-p {
+  color: #00FFFF;
+  position: absolute;
+  top: 27%;
+  right: 87%;
+  transform: scale(1.4,2.8);
+  transform-origin: center;
+  font-size: 32px
+}
